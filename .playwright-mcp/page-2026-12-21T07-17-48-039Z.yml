@@ -1,0 +1,56 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - link "오늘의 빵 · 본사 관리" [ref=f3e3] [cursor=pointer]:
+      - /url: /
+    - navigation [ref=f3e4]:
+      - link "홈" [ref=f3e5] [cursor=pointer]:
+        - /url: /
+      - link "상품 목록" [ref=f3e6] [cursor=pointer]:
+        - /url: /products/
+      - link "장바구니 (2)" [ref=f3e7] [cursor=pointer]:
+        - /url: /cart/
+      - link "픽업 예약" [ref=f3e8] [cursor=pointer]:
+        - /url: /reservations/new/
+    - generic [ref=f3e9]:
+      - generic [ref=f3e10]:
+        - generic [ref=f3e11]: 회원 등급
+        - combobox "회원 등급" [ref=f3e12]:
+          - option "일반"
+          - option "골드" [selected]
+        - button "적용" [ref=f3e13] [cursor=pointer]
+      - generic [ref=f3e14]: 골드 회원 10% 할인
+  - main [ref=f3e15]:
+    - heading "장바구니 (골드 회원)" [level=1] [ref=f3e16]
+    - table [ref=f3e17]:
+      - rowgroup [ref=f3e18]:
+        - row [ref=f3e19]:
+          - columnheader "상품명" [ref=f3e20]
+          - columnheader "단가" [ref=f3e21]
+          - columnheader "수량" [ref=f3e22]
+          - columnheader "금액" [ref=f3e23]
+      - rowgroup [ref=f3e24]:
+        - row [ref=f3e25]:
+          - cell [ref=f3e26]:
+            - link "호두 깜빠뉴" [ref=f3e27] [cursor=pointer]:
+              - /url: /products/walnut-campagne/
+          - cell "3,920원" [ref=f3e28]
+          - cell "2" [ref=f3e29]
+          - cell "7,840원" [ref=f3e30]
+    - paragraph [ref=f3e31]:
+      - text: 합계
+      - strong [ref=f3e32]: 7,840원
+    - button "주문하기" [ref=f3e34] [cursor=pointer]
+    - button "장바구니 비우기" [ref=f3e36] [cursor=pointer]
+  - generic [ref=f3e38]:
+    - generic [ref=f3e39]: 디버그 바(참고용 · 측정값 아님)
+    - generic [ref=f3e40]:
+      - text: 쿼리
+      - strong [ref=f3e41]: 1개
+    - generic [ref=f3e42]:
+      - text: 서버 처리 시간
+      - strong [ref=f3e43]: 6ms
+    - generic [ref=f3e44]:
+      - text: 뷰
+      - code [ref=f3e45]: catalog.shop_views.cart_view
+    - link "쿼리 패턴별로 보기" [ref=f3e46] [cursor=pointer]:
+      - /url: /cart/?sql=1

@@ -1,0 +1,62 @@
+- generic [active] [ref=f2e1]:
+  - banner [ref=f2e2]:
+    - link "오늘의 빵 · 본사 관리" [ref=f2e3] [cursor=pointer]:
+      - /url: /
+    - navigation [ref=f2e4]:
+      - link "홈" [ref=f2e5] [cursor=pointer]:
+        - /url: /
+      - link "상품 목록" [ref=f2e6] [cursor=pointer]:
+        - /url: /products/
+      - link "장바구니 (0)" [ref=f2e7] [cursor=pointer]:
+        - /url: /cart/
+      - link "픽업 예약" [ref=f2e8] [cursor=pointer]:
+        - /url: /reservations/new/
+    - generic [ref=f2e9]:
+      - generic [ref=f2e10]:
+        - generic [ref=f2e11]: 회원 등급
+        - combobox "회원 등급" [ref=f2e12]:
+          - option "일반"
+          - option "골드" [selected]
+        - button "적용" [ref=f2e13] [cursor=pointer]
+      - generic [ref=f2e14]: 골드 회원 10% 할인
+  - main [ref=f2e15]:
+    - paragraph [ref=f2e16]:
+      - link "← 식빵·하드빵 목록" [ref=f2e17] [cursor=pointer]:
+        - /url: /products/?category=bread
+    - heading "호두 깜빠뉴" [level=1] [ref=f2e18]
+    - generic [ref=f2e19]:
+      - paragraph [ref=f2e20]:
+        - text: "종류: 식빵·하드빵 · 정가"
+        - strong [ref=f2e21]: 4,350원
+        - text: · 골드 회원가
+        - strong [ref=f2e22]: 3,910원
+      - generic [ref=f2e23]:
+        - generic [ref=f2e24]: 수량
+        - spinbutton "수량" [ref=f2e25]: "1"
+        - button "장바구니에 담기" [ref=f2e26] [cursor=pointer]
+      - paragraph [ref=f2e27]: "재료: 달걀, 밤, 소금, 호두"
+    - generic [ref=f2e28]:
+      - heading "영업 중인 매장 재고" [level=2] [ref=f2e29]
+      - paragraph [ref=f2e30]: "강남점: 6개"
+      - paragraph [ref=f2e31]: "본점: 9개"
+      - paragraph [ref=f2e32]: "분당점: 16개"
+      - paragraph [ref=f2e33]: "일산점: 2개"
+      - paragraph [ref=f2e34]: "판교점: 4개"
+    - generic [ref=f2e35]:
+      - heading "리뷰 3.7 (3)" [level=2] [ref=f2e36]
+      - paragraph [ref=f2e37]: ★4 또 살게요
+      - paragraph [ref=f2e38]: ★3 식감이 좋아요
+      - paragraph [ref=f2e39]: ★4 겉바속촉
+  - generic [ref=f2e41]:
+    - generic [ref=f2e42]: 디버그 바(참고용 · 측정값 아님)
+    - generic [ref=f2e43]:
+      - text: 쿼리
+      - strong [ref=f2e44]: 6개
+    - generic [ref=f2e45]:
+      - text: 서버 처리 시간
+      - strong [ref=f2e46]: 18ms
+    - generic [ref=f2e47]:
+      - text: 뷰
+      - code [ref=f2e48]: catalog.shop_views.product_detail
+    - link "쿼리 패턴별로 보기" [ref=f2e49] [cursor=pointer]:
+      - /url: /products/walnut-campagne/?sql=1
