@@ -1,10 +1,5 @@
 {
-  "language": "korean",
-  "model": "opusplan",
-  "plansDirectory": ".claude/plans",
-  "showClearContextOnPlanAccept": true,
   "permissions": {
-    "defaultMode": "default",
     "allow": [
       "Bash(git status*)",
       "PowerShell(git status*)",
@@ -14,6 +9,37 @@
       "PowerShell(git log*)",
       "Bash(git show*)",
       "PowerShell(git show*)"
-    ]
-  }
+    ],
+    "defaultMode": "default"
+  },
+  "model": "opusplan",
+  "enabledPlugins": {
+    "savvy-progress@claude-kit": true,
+    "savvy-flow@claude-kit": true,
+    "filetree@claude-code-filetree": true,
+    "replay-theater@claude-code-playground-mods": true
+  },
+  "extraKnownMarketplaces": {
+    "claude-kit": {
+      "source": {
+        "source": "github",
+        "repo": "JohnnyVizz/claude-kit"
+      }
+    },
+    "claude-code-filetree": {
+      "source": {
+        "source": "github",
+        "repo": "data-goblin/claude-code-filetree"
+      }
+    },
+    "claude-code-playground-mods": {
+      "source": {
+        "source": "directory",
+        "path": "C:\\Users\\USER\\Desktop\\Work\\AI_Agent\\lab\\module\\app\\.claude\\vendor\\replay-theater-marketplace"
+      }
+    }
+  },
+  "language": "korean",
+  "showClearContextOnPlanAccept": true,
+  "plansDirectory": ".claude/plans"
 }

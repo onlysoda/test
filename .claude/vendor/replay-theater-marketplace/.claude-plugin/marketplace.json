@@ -1,0 +1,12 @@
+{
+  "name": "claude-code-playground-mods",
+  "owner": { "name": "Claude Code DevRel" },
+  "metadata": { "description": "replay-theater only, copied from anthropics/claude-code-playground (claude-code/mods)." },
+  "plugins": [
+    {
+      "name": "replay-theater",
+      "source": "./replay-theater",
+      "description": "Step through the file edits Claude made in the last turn, one diff at a time."
+    }
+  ]
+}
